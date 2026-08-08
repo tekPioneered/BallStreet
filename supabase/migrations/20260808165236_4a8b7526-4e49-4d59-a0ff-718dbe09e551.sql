@@ -1,0 +1,1 @@
+alter table public.draws add column if not exists drawn_ticker text;

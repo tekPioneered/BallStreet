@@ -1,0 +1,1 @@
+update public.draws set window_end = now() + interval '70 seconds' where id = 22 and status = 'open';
