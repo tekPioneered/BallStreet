@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/rawbanner.png" alt="RAW — tokenized equities drawn every half hour on Solana" width="100%" />
+  
 </p>
 
 <h1 align="center">RAW</h1>
