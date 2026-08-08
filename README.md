@@ -22,8 +22,6 @@ Every 30 minutes the protocol closes a window and runs a draw:
 4. **A holder is drawn.** Every wallet holding the token is entered with weight equal to its balance. The selection runs inside the database over the full entry set, so it is the same cost with 50 holders or 50,000.
 5. **The prize is bought and sent.** The treasury swaps into the equity and transfers it to the winner. Every step lands on-chain with a Solscan link.
 
-Sell your position and you stop being entered. The deployer wallet is permanently excluded from winning.
-
 ## Fairness
 
 Each window commits to a seed hash before it opens and reveals the seed at close. The winner is a deterministic function of the revealed seed and the weighted entry list, both of which are public after the draw, so any result can be recomputed independently.
