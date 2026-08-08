@@ -33,8 +33,6 @@ Each window commits to a seed hash before it opens and reveals the seed at close
 - **Cloud (Postgres)** — draws, entries, payouts, treasury ledger, job locks
 - **Solana** — holder snapshots, swaps and transfers straight from an RPC node
 
-Scheduled work runs on database cron hitting two public endpoints once a minute: one claims and allocates fees, one reveals and settles due draws. Overlapping passes are prevented by per-draw advisory locks, so a window can never be paid twice.
-
 ## Development
 
 Requires Node.js and Bun.
