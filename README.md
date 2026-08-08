@@ -5,7 +5,7 @@
 <h1 align="center">RAW</h1>
 
 <p align="center">
-  A Solana token whose creator fees buy real tokenized equities and give them away, every half hour, to a holder chosen at random.
+  A Solana token whose creator fees buy real tokenized equities powered by xStocks and give them away, every half hour, to a holder chosen at random.
   <br />
   <a href="https://rawpacks.app">rawpacks.app</a> · <a href="https://x.com/rawpacksapp">@rawpacksapp</a>
 </p>
